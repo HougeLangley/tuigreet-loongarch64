@@ -62,3 +62,6 @@ unicode-width = "0.2.0"
 
 [profile.release]
 lto = true
+
+[patch.crates-io]
+utmp-raw = { path = "vendor/utmp-raw" }
